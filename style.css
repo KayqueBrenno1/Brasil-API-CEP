@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #050505, #111);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.box-cadastro {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(20, 20, 20, 0.95);
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(138, 0, 212, 0.25);
+}
+
+.box-cadastro h1 {
+    text-align: center;
+    color: #9b1dff;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.box-cadastro p {
+    text-align: center;
+    color: #999;
+    margin-bottom: 50px;
+}
+
+.grid-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px 35px;
+}
+
+.campo {
+    position: relative;
+}
+
+.campo input {
+    width: 100%;
+    background: transparent;
+    border-bottom: 2px solid #8A00D4;
+    outline: none;
+    padding: 12px 5px;
+    font-size: 15px;
+    padding-left: 12px;
+    color: white;
+}
+
+.campo label {
+    position: absolute;
+    left: 5px;
+    top: -10px;
+    color: #9b1dff;
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    margin: 60px auto 0 auto;
+    padding: 14px 70px;
+    border: none;
+    border-radius: 8px;
+    background: #8A00D4;
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(138, 0, 212, 0.5);
+    background: #9b1dff;
+}
