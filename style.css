@@ -22,12 +22,12 @@ body {
     background: rgba(20, 20, 20, 0.95);
     padding: 60px;
     border-radius: 20px;
-    box-shadow: 0 0 25px rgba(138, 0, 212, 0.25);
+    box-shadow: 0 0 25px crimson;
 }
 
 .box-cadastro h1 {
     text-align: center;
-    color: #9b1dff;
+    color: crimson;
     font-size: 38px;
     margin-bottom: 8px;
 }
@@ -51,7 +51,7 @@ body {
 .campo input {
     width: 100%;
     background: transparent;
-    border-bottom: 2px solid #8A00D4;
+    border-bottom: 2px solid crimson;
     outline: none;
     padding: 12px 5px;
     font-size: 15px;
@@ -63,7 +63,7 @@ body {
     position: absolute;
     left: 5px;
     top: -10px;
-    color: #9b1dff;
+    color: crimson;
     font-size: 16px;
 }
 
@@ -73,7 +73,7 @@ button {
     padding: 14px 70px;
     border: none;
     border-radius: 8px;
-    background: #8A00D4;
+    background: crimson;
     color: white;
     font-size: 22px;
     font-weight: 600;
@@ -83,6 +83,6 @@ button {
 
 button:hover {
     transform: scale(1.05);
-    box-shadow: 0 0 20px rgba(138, 0, 212, 0.5);
-    background: #9b1dff;
+    box-shadow: 0 0 20px crimson;
+    background: crimson;
 }
